@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KODEXO</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Tahoma;
+  background: #0B0F1A;
+  color: white;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: #111827;
+}
+
+header h1 {
+  color: #2563EB;
+}
+
+nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(45deg,#2563EB,#7C3AED);
+}
+
+.hero button {
+  padding: 12px 20px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 8px;
+}
+
+.products {
+  text-align: center;
+  padding: 40px;
+}
+
+.card {
+  background: #1e293b;
+  display: inline-block;
+  margin: 15px;
+  padding: 20px;
+  border-radius: 12px;
+  width: 200px;
+}
+
+button {
+  background: #2563EB;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.packages {
+  text-align: center;
+  padding: 40px;
+}
+
+.package {
+  display: inline-block;
+  background: #111827;
+  margin: 15px;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111827;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>KODEXO</h1>
+<nav>
+<a href="#">الرئيسية</a>
+<a href="#">الاشتراكات</a>
+<a href="#">الباقات</a>
+<a href="#">تواصل</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>اشتراكات رقمية بأسعار خيالية 🔥</h2>
+<p>كل خدماتك في مكان واحد</p>
+<button>ابدأ الآن</button>
+</section>
+
+<section class="products">
+<h2>الاشتراكات</h2>
+
+<div class="card">
+<h3>Canva Pro</h3>
+<p>5$</p>
+<button>شراء</button>
+</div>
+
+<div class="card">
+<h3>ChatGPT Plus</h3>
+<p>10$</p>
+<button>شراء</button>
+</div>
+
+<div class="card">
+<h3>Photoshop</h3>
+<p>8$</p>
+<button>شراء</button>
+</div>
+
+<div class="card">
+<h3>Microsoft 365</h3>
+<p>7$</p>
+<button>شراء</button>
+</div>
+
+</section>
+
+<section class="packages">
+<h2>الباقات 🔥</h2>
+
+<div class="package">
+<h3>باقة المصمم</h3>
+<p>Canva + Photoshop</p>
+<p>9$</p>
+</div>
+
+<div class="package">
+<h3>باقة العمل</h3>
+<p>ChatGPT + Microsoft</p>
+<p>12$</p>
+</div>
+
+<div class="package">
+<h3>باقة كاملة</h3>
+<p>كل الاشتراكات</p>
+<p>20$</p>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 KODEXO - جميع الحقوق محفوظة</p>
+</footer>
+
+</body>
+</html>
